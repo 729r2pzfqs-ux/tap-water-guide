@@ -814,7 +814,7 @@ def build_city_index():
 """
     schemas = [bc_ld]
     title = "All Cities &mdash; Tap Water Safety by City | TapWaterGuide"
-    desc = f"Browse tap water safety ratings for {len(US_CITIES)} US cities and {len(INTL_CITIES)} world cities covered by TapWaterGuide."
+    desc = f"Browse tap water safety ratings for {len(US_CITIES)} US cities and {len(INTL_CITIES)} world cities. See at a glance where you can drink it and where to use bottled."
     html = page(title, desc, "/city/", body, schemas=schemas, active_nav="world")
     write_page("/city/", html)
     register("/city/", "0.9", "weekly")
