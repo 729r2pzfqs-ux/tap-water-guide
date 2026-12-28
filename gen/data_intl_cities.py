@@ -281,7 +281,7 @@ INTL_CITIES = [
             ("Is the free water at Hanoi restaurants safe?", "Restaurants commonly serve boiled or filtered water which is generally safe, but bottled water remains the safest default if unsure."),
             ("Do Hanoi residents drink tap water?", "No, boiling water or buying bottled/filtered water is standard practice."),
         ],
-        meta_description="No, tap water in Hanoi is not safe to drink. Use bottled or boiled water &mdash; see traveler tips."),
+        meta_description="No, tap water in Hanoi is not safe to drink. Use bottled or boiled water &mdash; see why, what locals do, and tips for restaurants."),
 
     dict(slug="lima", name="Lima", country_slug="peru", country_name="Peru",
         rating="Not Safe",
@@ -295,7 +295,7 @@ INTL_CITIES = [
             ("Is tap water safe in Lima's tourist areas like Miraflores?", "No, the same precautions apply throughout the city, including popular tourist neighborhoods."),
             ("Do Lima residents drink tap water?", "Most boil water before drinking or rely on bottled water rather than drinking straight from the tap."),
         ],
-        meta_description="No, tap water in Lima is not safe to drink. Use bottled or purified water &mdash; see traveler tips."),
+        meta_description="No, tap water in Lima is not safe to drink, Miraflores included. Use bottled or purified water &mdash; see why and what locals do."),
 
     dict(slug="buenos-aires", name="Buenos Aires", country_slug="argentina", country_name="Argentina",
         rating="Safe",
@@ -365,7 +365,7 @@ INTL_CITIES = [
             ("Is tap water safe at Nairobi hotels?", "Most hotels provide bottled water as standard; confirm with your specific accommodation."),
             ("Do Nairobi residents drink tap water?", "Most urban households boil or filter water, or purchase bottled water, rather than drinking directly from the tap."),
         ],
-        meta_description="No, tap water in Nairobi is not safe to drink. Use bottled or filtered water &mdash; see travel tips."),
+        meta_description="No, tap water in Nairobi is not safe to drink. Use bottled or filtered water &mdash; see why, what hotels offer, and what locals do."),
 
     dict(slug="sydney", name="Sydney", country_slug="australia", country_name="Australia",
         rating="Safe",
@@ -379,7 +379,7 @@ INTL_CITIES = [
             ("Where does Sydney's water come from?", "Primarily the Warragamba Dam and surrounding protected catchments, treated at the Prospect plant."),
             ("Can tourists drink Sydney tap water?", "Yes, it's safe for tourists throughout the city."),
         ],
-        meta_description="Yes, Sydney tap water is safe and known for its soft, pleasant taste. See where it comes from."),
+        meta_description="Yes, Sydney tap water is safe to drink and known for its soft, pleasant taste. See hardness and how Warragamba Dam supplies it."),
 
     dict(slug="auckland", name="Auckland", country_slug="new-zealand", country_name="New Zealand",
         rating="Safe",
@@ -407,7 +407,7 @@ INTL_CITIES = [
             ("Where does Dublin's water come from?", "Primarily the River Liffey and the Vartry Reservoir."),
             ("Can tourists drink Dublin tap water?", "Yes, it's safe for tourists throughout the city."),
         ],
-        meta_description="Yes, Dublin tap water is safe to drink and regulated under EU standards. See where it comes from."),
+        meta_description="Yes, Dublin tap water is safe to drink and regulated under EU standards. See hardness and how the Liffey and Vartry supply it."),
 
     dict(slug="vienna", name="Vienna", country_slug="austria", country_name="Austria",
         rating="Safe",
